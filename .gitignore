@@ -127,3 +127,26 @@ dmypy.json
 
 # Pyre type checker
 .pyre/
+
+# ---------------------------------------------------------------------------
+# Repo-specific additions
+# ---------------------------------------------------------------------------
+
+# OS / editor files
+.DS_Store
+.vscode/
+.idea/
+
+# Large data files (over 50 MB). .gitignore cannot filter by size, so known
+# large files are listed here. Before committing new data, check with:
+#   find . -size +50M -not -path "./.git/*"
+# Kaggle Credit Card Fraud Detection dataset (~150 MB): see its data/SOURCE.md
+classification/credit-card-fraud-detection/data/creditcard.csv
+creditcard.csv
+# datasets-unassigned/rating.zip unzips to rating.csv (~111 MB); keep it zipped
+datasets-unassigned/rating.csv
+rating.csv
+
+# Files the notebooks generate when run
+web-scraping/amazon-web-scraping/data/AmazonWebScraperDataset.csv
+nlp/text-analysis/data/output_file.xlsx

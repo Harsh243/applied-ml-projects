@@ -1,0 +1,27 @@
+# Third-party libraries imported across the notebooks (Food_delivary_app-master excluded).
+# Versions are not pinned: the notebooks were written in Colab and record no versions.
+
+# Core data / ML
+pandas
+numpy
+scikit-learn
+matplotlib        # also provides pylab (used in delhi-air-quality-forecasting)
+seaborn
+plotly
+
+# Time series
+statsmodels
+prophet
+yfinance
+
+# NLP and web scraping
+nltk
+beautifulsoup4
+requests
+chardet
+
+# Not imported directly, but pandas needs it for read_excel / to_excel (nlp/text-analysis)
+openpyxl
+
+# To run the notebooks locally
+jupyter
